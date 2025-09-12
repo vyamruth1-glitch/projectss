@@ -10,6 +10,27 @@ st.set_page_config(page_title="Dynamic Hypothesis Generator (flan-t5-base + FAIS
 st.title(" Dynamic Research Hypothesis Generator")
 
 # -------------------------
+# Intro / Getting Started
+# -------------------------
+with st.expander("ℹ️ Getting Started (Click to Expand)", expanded=True):
+    st.markdown("""
+    Welcome to the **Dynamic Research Hypothesis Generator** 🎯
+
+    This tool helps you **turn a research question into a structured, testable hypothesis**.
+    It combines:
+    - 🔍 Document retrieval (FAISS)  
+    - 🤖 A language model (Flan-T5)  
+    - 📊 Domain defaults and metrics  
+
+    ### How to use:
+    1. Select or type a **research question** (e.g., "Does meditation reduce anxiety in students?").  
+    2. Click **Generate Polished Hypothesis**.  
+    3. The app will produce a **structured hypothesis** including study design, intervention, outcomes, and effect size.  
+
+    💡 Use the dropdown to quickly load example queries if you’re not sure what to try.
+    """)
+
+# -------------------------
 # FAISS + Embeddings
 # -------------------------
 _FAISS_AVAILABLE = False
@@ -126,22 +147,11 @@ def load_model(model_name="google/flan-t5-base", device="cpu"):
 
 
 # -------------------------
-# Helpers: study type, defaults, metrics & comparator
+# Helpers (population, defaults, metrics, comparator)
 # -------------------------
 def extract_population(question: str) -> str:
-    pops = [
-        "older adults",
-        "adults",
-        "adolescents",
-        "teenagers",
-        "children",
-        "infants",
-        "pregnant women",
-        "patients",
-        "students",
-        "young adults",
-        "office workers",
-    ]
+    pops = ["older adults", "adults", "adolescents", "teenagers", "children", "infants",
+            "pregnant women", "patients", "students", "young adults", "office workers"]
     q = question.lower()
     for p in pops:
         if p in q:
@@ -163,10 +173,7 @@ def domain_defaults(question: str) -> Dict[str, str]:
     if "anxiety" in q or "stress" in q or "mindfulness" in q or "meditation" in q:
         return {"timeframe": "8–12 weeks", "effect": "small-to-moderate reduction (approx.)"}
     if "reading" in q or "math" in q or "learning" in q or "stem" in q or "education" in q:
-        return {
-            "timeframe": "one semester (~12–16 weeks)",
-            "effect": "small-to-moderate improvement (Cohen’s d ~0.2–0.5)",
-        }
+        return {"timeframe": "one semester (~12–16 weeks)", "effect": "small-to-moderate improvement (Cohen’s d ~0.2–0.5)"}
     if "fitness" in q or "exercise" in q or "adherence" in q:
         return {"timeframe": "12 weeks", "effect": "10–20% relative improvement (approx.)"}
     if "access to higher education" in q:
@@ -177,35 +184,30 @@ def domain_defaults(question: str) -> Dict[str, str]:
 def metric_suggestions(question: str) -> str:
     q = question.lower()
     if "anxiety" in q or "stress" in q or "depress" in q or "mindfulness" in q or "meditation" in q:
-        return "Perceived Stress Scale (PSS) or State-Trait Anxiety Inventory (STAI); measured at baseline and 8–12 weeks"
+        return "Perceived Stress Scale (PSS) or STAI; measured at baseline and 8–12 weeks"
     if "sleep" in q or "insomnia" in q:
-        return "Sleep efficiency measured by actigraphy (or PSQI questionnaire); measured over 1–2 weeks pre/post intervention"
+        return "Sleep efficiency by actigraphy or PSQI; measured over 1–2 weeks pre/post"
     if any(k in q for k in ["stem", "learning", "education", "reading", "math", "comprehension", "test"]):
-        return (
-            "Objective learning outcomes such as validated concept inventory, standardized test score, "
-            "or GPA/pass rate; measured pre- and post-intervention (one semester)"
-        )
-    if "fitness" in q or "exercise" in q or "vo2" in q or "cardio" in q:
-        return "VO2max or time-to-exhaustion test, plus weekly MVPA minutes (accelerometer)"
-    if "adolescent" in q and "sleep" in q:
-        return "Sleep duration and sleep efficiency by actigraphy, plus PSQI"
-    if "adherence" in q or "medication" in q or "treatment" in q:
-        return "Medication adherence % via electronic pill bottle or pharmacy refill records; clinical biomarker if applicable"
-    return "Specify a validated, objective primary outcome appropriate to the domain"
+        return "Standardized test score, GPA, or validated concept inventory; measured pre- and post-intervention"
+    if "fitness" in q or "exercise" in q:
+        return "VO2max test, or weekly MVPA minutes via accelerometer"
+    if "adherence" in q:
+        return "Medication adherence % or biomarker improvement"
+    return "Validated metric appropriate to outcome"
 
 
 def suggest_comparator(question: str) -> str:
     q = question.lower()
     if any(k in q for k in ["does", "effect of", "reduce", "improve", "increase"]):
-        if any(ed in q for ed in ["education", "learning", "student", "college", "school", "stem"]):
-            return "Traditional lecture-based instruction or standard curriculum (active control)"
-        if any(mh in q for mh in ["anxiety", "stress", "depress", "mindfulness", "meditation"]):
-            return "Waitlist control or active control (e.g., relaxation training or health education)"
-        if any(s in q for s in ["sleep", "insomnia"]):
-            return "Sleep hygiene advice or waitlist control"
-        if any(f in q for f in ["exercise", "fitness"]):
+        if "education" in q or "learning" in q:
+            return "Traditional lectures or standard curriculum"
+        if "anxiety" in q or "stress" in q or "meditation" in q:
+            return "Waitlist or relaxation training control"
+        if "sleep" in q:
+            return "Sleep hygiene advice or waitlist"
+        if "exercise" in q:
             return "Standard exercise advice or usual care"
-    return "Standard care / usual practice or an appropriate active comparator"
+    return "Standard care / appropriate active comparator"
 
 
 # -------------------------
@@ -271,7 +273,7 @@ def parse_model_output(text: str) -> Dict[str, str]:
 
 
 # -------------------------
-# Fallbacks (polished)
+# Fallback
 # -------------------------
 def polished_dynamic_fallback(question: str) -> Dict[str, str]:
     pop = extract_population(question)
@@ -285,7 +287,7 @@ def polished_dynamic_fallback(question: str) -> Dict[str, str]:
         "Intervention": intervention,
         "Comparison group": comparator,
         "Primary measurable outcome": metric,
-        "Secondary outcomes": "Related measures (e.g., retention, satisfaction, secondary scales / process metrics)",
+        "Secondary outcomes": "Additional outcomes like retention, satisfaction, or secondary scales",
         "Expected effect size and justification": defaults["effect"],
     }
 
@@ -379,17 +381,22 @@ if st.button("Generate Polished Hypothesis"):
 
     st.download_button("⬇️ Download JSON", json.dumps(merged, indent=2), "hypothesis.json")
 
-    with st.expander("ℹ️ Explanation of Fields"):
+    # Detailed explanation
+    with st.expander("ℹ️ Explanation of Fields and Terms"):
         st.markdown("""
-        - **HYPOTHESIS** → One-sentence summary prediction.  
-        - **Study design** → Type of study (RCT, observational, etc.), duration, blinding.  
-        - **Intervention** → What is being tested (treatment, teaching method, etc.).  
-        - **Comparison group** → The baseline/control group.  
-        - **Primary measurable outcome** → Main variable measured (metric + method + timeframe).  
-        - **Secondary outcomes** → Additional measures that support findings.  
-        - **Expected effect size and justification** → Approximate impact size and reasoning.  
-        """)
+        ### Guide to the Hypothesis Output
+        - **HYPOTHESIS** → One-sentence summary prediction framed as a testable statement.  
+        - **Study design** → Type of study (e.g., RCT = Randomized Controlled Trial, the gold standard), duration, blinding.  
+        - **Intervention** → What is being tested (e.g., meditation, VR teaching, supplements).  
+        - **Comparison group** → The baseline/control group (e.g., placebo, standard care, lectures).  
+        - **Primary measurable outcome** → The main variable measured, including metric, method, and timeframe.  
+        - **Secondary outcomes** → Extra outcomes that provide context but aren’t the main focus.  
+        - **Expected effect size and justification** → Predicted strength of the effect and why (small, medium, large).  
 
-with st.expander("Debug logs"):
-    for msg in _DEBUG_LOGS:
-        st.text(msg)
+        ### Mini Glossary
+        - **RCT (Randomized Controlled Trial)** → Participants are randomly assigned to intervention or control, reducing bias.  
+        - **Blinding** → Participants/researchers don’t know who gets which treatment to prevent bias.  
+        - **Comparator** → The control or alternative group used for comparison.  
+        - **Effect size** → The magnitude of the observed change (small, moderate, or large).  
+        - **Outcome measure** → The specific metric used to track change (e.g., anxiety score, GPA, VO2max).  
+        """)
