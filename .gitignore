@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+venv/
+.venv/
+pip-log.txt
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual env / python build
+build/
+dist/
+
+# Data and model artifacts (do not commit large binary files)
+*.pt
+*.pth
+*.bin
+faiss_index.faiss
+docs.json
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
