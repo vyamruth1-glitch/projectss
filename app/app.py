@@ -7,7 +7,7 @@ from typing import Dict, List, Optional, Any
 from pathlib import Path
 
 st.set_page_config(page_title="Dynamic Hypothesis Generator (flan-t5-base + FAISS)", layout="wide")
-st.title("🧪 Dynamic Research Hypothesis Generator")
+st.title(" Dynamic Research Hypothesis Generator")
 
 # -------------------------
 # FAISS + Embeddings
@@ -175,42 +175,28 @@ def domain_defaults(question: str) -> Dict[str, str]:
 
 
 def metric_suggestions(question: str) -> str:
-    """
-    Returns specific, actionable primary metric suggestions tailored to the question.
-    """
     q = question.lower()
-    # Mental health / anxiety / stress
     if "anxiety" in q or "stress" in q or "depress" in q or "mindfulness" in q or "meditation" in q:
         return "Perceived Stress Scale (PSS) or State-Trait Anxiety Inventory (STAI); measured at baseline and 8–12 weeks"
-    # Sleep
     if "sleep" in q or "insomnia" in q:
         return "Sleep efficiency measured by actigraphy (or PSQI questionnaire); measured over 1–2 weeks pre/post intervention"
-    # Education / STEM / learning
     if any(k in q for k in ["stem", "learning", "education", "reading", "math", "comprehension", "test"]):
         return (
-            "Objective learning outcomes such as (a) validated concept inventory for the subject (e.g., Force Concept Inventory for physics), "
-            "(b) standardized test score or course exam percentage, and (c) course GPA / pass rate; measured pre- and post-intervention (one semester)"
+            "Objective learning outcomes such as validated concept inventory, standardized test score, "
+            "or GPA/pass rate; measured pre- and post-intervention (one semester)"
         )
-    # Physical fitness
     if "fitness" in q or "exercise" in q or "vo2" in q or "cardio" in q:
-        return "VO2max or time-to-exhaustion test, plus weekly moderate-to-vigorous physical activity (MVPA) minutes (accelerometer)"
-    # Sleep hygiene / adolescent sleep
+        return "VO2max or time-to-exhaustion test, plus weekly MVPA minutes (accelerometer)"
     if "adolescent" in q and "sleep" in q:
         return "Sleep duration and sleep efficiency by actigraphy, plus PSQI"
-    # Medication / adherence / clinical outcomes
     if "adherence" in q or "medication" in q or "treatment" in q:
         return "Medication adherence % via electronic pill bottle or pharmacy refill records; clinical biomarker if applicable"
-    # General fallback
-    return "Specify a validated, objective primary outcome appropriate to the domain (e.g., validated scale, objective test score, biomarker)"
+    return "Specify a validated, objective primary outcome appropriate to the domain"
 
 
 def suggest_comparator(question: str) -> str:
-    """
-    Return a concrete comparator suggestion based on the question.
-    """
     q = question.lower()
     if any(k in q for k in ["does", "effect of", "reduce", "improve", "increase"]):
-        # intervention questions usually compare to usual instruction/care or waitlist/placebo
         if any(ed in q for ed in ["education", "learning", "student", "college", "school", "stem"]):
             return "Traditional lecture-based instruction or standard curriculum (active control)"
         if any(mh in q for mh in ["anxiety", "stress", "depress", "mindfulness", "meditation"]):
@@ -219,8 +205,7 @@ def suggest_comparator(question: str) -> str:
             return "Sleep hygiene advice or waitlist control"
         if any(f in q for f in ["exercise", "fitness"]):
             return "Standard exercise advice or usual care"
-    # fallback
-    return "Standard care / usual practice or an appropriate active comparator (e.g., alternative pedagogy, sham, or waitlist)"
+    return "Standard care / usual practice or an appropriate active comparator"
 
 
 # -------------------------
@@ -318,7 +303,7 @@ def generate_with_model(tok, mod, prompt: str, device_choice="cpu") -> str:
         attention_mask=attn,
         max_new_tokens=400,
         num_beams=4,
-        do_sample=False,  # deterministic
+        do_sample=False,
         no_repeat_ngram_size=3,
         early_stopping=True,
     )
@@ -334,12 +319,22 @@ with col1:
     device_choice = st.selectbox("Device", ["cpu", "cuda"], 0)
     use_model = st.checkbox("Use model (unchecked → fallback only)", True)
     load_btn = st.button("Load model")
+
+example_queries = [
+    "Does daily meditation reduce anxiety in university students?",
+    "Does virtual reality-based teaching improve STEM learning outcomes in college students?",
+    "Does regular exercise improve sleep quality in older adults?",
+    "Does vitamin D supplementation reduce depression in adolescents?",
+    "Does AI-based tutoring improve math comprehension in high school students?",
+]
+
 with col2:
+    selected_example = st.selectbox("💡 Choose an example query (optional):", [""] + example_queries)
     question = st.text_area(
         "Research question / prompt",
-        value="Does virtual reality-based teaching improve STEM learning outcomes in college students?",
+        value=selected_example if selected_example else example_queries[1],
         height=140,
-        placeholder="Example: Does vitamin D supplementation reduce depression in adolescents?",
+        placeholder="Type or select a research question...",
     )
 
 status = st.empty()
@@ -374,7 +369,6 @@ if st.button("Generate Polished Hypothesis"):
             st.code(model_text)
         parsed = parse_model_output(model_text)
 
-    # merge parsed output (from LLM) with fallback defaults: LLM values override fallback
     merged = {**fallback, **parsed}
     st.markdown("## ✅ Result — Polished Structured Hypothesis")
     for k, v in merged.items():
@@ -384,6 +378,17 @@ if st.button("Generate Polished Hypothesis"):
             st.markdown(f"- **{k}:** {v}")
 
     st.download_button("⬇️ Download JSON", json.dumps(merged, indent=2), "hypothesis.json")
+
+    with st.expander("ℹ️ Explanation of Fields"):
+        st.markdown("""
+        - **HYPOTHESIS** → One-sentence summary prediction.  
+        - **Study design** → Type of study (RCT, observational, etc.), duration, blinding.  
+        - **Intervention** → What is being tested (treatment, teaching method, etc.).  
+        - **Comparison group** → The baseline/control group.  
+        - **Primary measurable outcome** → Main variable measured (metric + method + timeframe).  
+        - **Secondary outcomes** → Additional measures that support findings.  
+        - **Expected effect size and justification** → Approximate impact size and reasoning.  
+        """)
 
 with st.expander("Debug logs"):
     for msg in _DEBUG_LOGS:
