@@ -1,0 +1,602 @@
+[
+  {
+    "id": "doc1",
+    "title": "Randomized trial of daily meditation for university students",
+    "text": "A randomized pilot trial evaluated daily 20-minute meditation sessions among university students. The trial reported reductions in self-reported anxiety (STAI) and perceived stress (PSS). Effects were small-to-moderate at 8 weeks and measurement used validated self-report scales.",
+    "url": "https://example.org/meditation-students"
+  },
+  {
+    "id": "doc2",
+    "title": "Cohort evidence: hydration and skin health",
+    "text": "A prospective cohort examined increased water intake and skin hydration. Objective measures using corneometry and participant self-reports indicated modest improvements in hydration and appearance over 12 weeks compared with baseline.",
+    "url": "https://example.org/hydration-skin"
+  },
+  {
+    "id": "doc3",
+    "title": "Bilingual education and cognitive outcomes in children",
+    "text": "Observational and quasi-experimental studies suggest bilingual education may lead to improvements in executive function, working memory, and problem-solving skills in primary school children. Effects are typically small-to-moderate and vary by program design.",
+    "url": "https://example.org/bilingual-education"
+  },
+  {
+    "id": "doc4",
+    "title": "Social media use and adolescent sleep",
+    "text": "Cross-sectional and longitudinal studies report associations between pre-sleep social media use and reduced sleep quality in adolescents. Outcomes were measured by sleep diaries, questionnaires, and actigraphy. Confounding factors such as screen brightness and stress were noted.",
+    "url": "https://example.org/socialmedia-sleep"
+  },
+  {
+    "id": "doc5",
+    "title": "Online learning and higher education access in rural settings",
+    "text": "Mixed-methods studies indicate online learning can improve access to higher education in rural populations. Benefits include flexibility and reduced travel time. Barriers include infrastructure limitations, dropout rates, and varying digital literacy.",
+    "url": "https://example.org/online-learning-rural"
+  },
+  {
+    "id": "doc6",
+    "title": "Homework load and student creativity",
+    "text": "Cross-sectional surveys in high school students indicate that heavy homework load is negatively associated with creativity and intrinsic motivation. Reducing homework assignments was correlated with more time for creative tasks and improved academic engagement.",
+    "url": "https://example.org/homework-creativity"
+  },
+  {
+    "id": "doc7",
+    "title": "Critical thinking training in college freshmen",
+    "text": "Randomized classroom interventions teaching critical thinking frameworks to college freshmen showed improved reading comprehension scores and analytical reasoning after one semester compared with standard instruction.",
+    "url": "https://example.org/critical-thinking"
+  },
+  {
+    "id": "doc8",
+    "title": "Physical activity and cognitive aging",
+    "text": "Longitudinal cohort studies in older adults suggest regular physical activity is associated with slower cognitive decline. Effects are measured with standardized neuropsychological tests and functional outcomes.",
+    "url": "https://example.org/activity-cognitive-aging"
+  },
+  {
+    "id": "doc9",
+    "title": "Dietary fiber intake and metabolic health",
+    "text": "Prospective studies show that higher dietary fiber intake is linked to lower risk of type 2 diabetes and improved metabolic health. Outcomes include reduced fasting glucose, improved insulin sensitivity, and weight control.",
+    "url": "https://example.org/fiber-metabolic-health"
+  },
+  {
+    "id": "doc10",
+    "title": "Artificial intelligence in medical imaging",
+    "text": "Systematic reviews of AI-based diagnostic imaging tools indicate high accuracy in detecting tumors compared with radiologists. Studies emphasize the need for large-scale external validation and prospective trials.",
+    "url": "https://example.org/ai-medical-imaging"
+  },
+  {
+    "id": "doc11",
+    "title": "Sleep hygiene interventions and adolescent mood",
+    "text": "School-based interventions teaching sleep hygiene produced modest improvements in sleep duration and daytime mood reported by adolescents in cluster-RCTs.",
+    "url": "https://example.org/sleep-hygiene"
+  },
+  {
+    "id": "doc12",
+    "title": "Mindfulness-based stress reduction and workplace burnout",
+    "text": "MBSR programs in employee populations showed moderate reductions in burnout and perceived stress across several controlled trials.",
+    "url": "https://example.org/mbsr-burnout"
+  },
+  {
+    "id": "doc13",
+    "title": "Cognitive behavioral therapy for insomnia",
+    "text": "CBT-I demonstrates robust improvements in sleep onset latency and sleep efficiency in adults compared with sleep hygiene advice in randomized trials.",
+    "url": "https://example.org/cbt-insomnia"
+  },
+  {
+    "id": "doc14",
+    "title": "Mobile health interventions and medication adherence",
+    "text": "Randomized trials of SMS reminders and app-based prompts improved short-term medication adherence for chronic conditions, though effect sizes were reduced at longer follow-up.",
+    "url": "https://example.org/mhealth-adherence"
+  },
+  {
+    "id": "doc15",
+    "title": "Active commuting and cardiovascular fitness",
+    "text": "Observational and intervention studies suggest that switching to walking or cycling to work is associated with improved VO2max and reductions in cardiovascular risk markers.",
+    "url": "https://example.org/active-commuting"
+  },
+  {
+    "id": "doc16",
+    "title": "School breakfast programs and academic performance",
+    "text": "Quasi-experimental evaluations show small improvements in attention and test scores in schools that implemented universal breakfast programs, particularly in lower-SES populations.",
+    "url": "https://example.org/school-breakfast"
+  },
+  {
+    "id": "doc17",
+    "title": "Peer tutoring and mathematics achievement",
+    "text": "Randomized classroom trials indicate peer tutoring improves math fluency and problem-solving, especially for struggling students.",
+    "url": "https://example.org/peer-tutoring"
+  },
+  {
+    "id": "doc18",
+    "title": "Probiotic supplementation and gastrointestinal symptoms",
+    "text": "Meta-analyses suggest certain probiotic strains can reduce duration and severity of acute infectious diarrhea and modestly improve IBS symptoms in adults.",
+    "url": "https://example.org/probiotics-gastro"
+  },
+  {
+    "id": "doc19",
+    "title": "Telepsychiatry outcomes in rural mental health care",
+    "text": "Randomized and observational studies show telepsychiatry provides comparable symptom reduction to in-person care for common mental disorders and improves access in remote areas.",
+    "url": "https://example.org/telepsychiatry"
+  },
+  {
+    "id": "doc20",
+    "title": "Sodium reduction policies and blood pressure",
+    "text": "Population-level sodium reduction interventions are associated with small but meaningful population decreases in average blood pressure and cardiovascular events over time.",
+    "url": "https://example.org/sodium-reduction"
+  },
+  {
+    "id": "doc21",
+    "title": "Green space exposure and mental wellbeing",
+    "text": "Longitudinal studies link proximity to green spaces with reductions in anxiety and improvements in subjective wellbeing, controlling for socioeconomic confounders.",
+    "url": "https://example.org/green-space"
+  },
+  {
+    "id": "doc22",
+    "title": "Air pollution reduction and pediatric asthma exacerbations",
+    "text": "Natural experiments reducing emissions correlate with measurable declines in pediatric asthma hospitalizations and respiratory symptoms.",
+    "url": "https://example.org/airpollution-asthma"
+  },
+  {
+    "id": "doc23",
+    "title": "Peer influence on adolescent substance use",
+    "text": "Longitudinal social network analyses show that peer group norms and exposure predict initiation of alcohol and tobacco use in adolescence.",
+    "url": "https://example.org/peer-substance"
+  },
+  {
+    "id": "doc24",
+    "title": "Low-carbohydrate diets and weight loss",
+    "text": "Randomized comparisons show low-carbohydrate diets produce greater short-term weight loss versus low-fat diets, but differences narrow by 12 months.",
+    "url": "https://example.org/low-carb-weightloss"
+  },
+  {
+    "id": "doc25",
+    "title": "Computerized adaptive testing in higher education",
+    "text": "Validation studies show CAT approaches reduce test length while preserving reliability and can more accurately measure student ability than fixed tests.",
+    "url": "https://example.org/cat-education"
+  },
+  {
+    "id": "doc26",
+    "title": "Adaptive learning platforms and personalized instruction",
+    "text": "Controlled pilot studies indicate adaptive learning platforms increase mastery and reduce time-to-proficiency for certain STEM subjects.",
+    "url": "https://example.org/adaptive-learning"
+  },
+  {
+    "id": "doc27",
+    "title": "Vaccination campaigns and community immunity",
+    "text": "Epidemiological modeling combined with observational data highlights the importance of high coverage for herd immunity and disease outbreak prevention.",
+    "url": "https://example.org/vaccination-campaigns"
+  },
+  {
+    "id": "doc28",
+    "title": "High-intensity interval training vs continuous training",
+    "text": "Randomized trials suggest HIIT yields similar or superior improvements in cardiometabolic fitness in less time than moderate-intensity continuous training.",
+    "url": "https://example.org/hiit-vs-continuous"
+  },
+  {
+    "id": "doc29",
+    "title": "Plant-based diets and cholesterol",
+    "text": "Clinical trials and systematic reviews show plant-based diets lower LDL cholesterol and improve other cardiometabolic markers compared with omnivorous diets.",
+    "url": "https://example.org/plant-diets"
+  },
+  {
+    "id": "doc30",
+    "title": "Smartphone cognitive training and transfer effects",
+    "text": "Mobile cognitive training apps show task-specific improvements but limited evidence for general transfer to broader cognitive functions in randomized trials.",
+    "url": "https://example.org/cognitive-apps"
+  },
+  {
+    "id": "doc31",
+    "title": "Noise reduction interventions and classroom learning",
+    "text": "Quasi-experimental work demonstrates that reducing classroom noise improves speech comprehension and yields small gains in early literacy outcomes.",
+    "url": "https://example.org/noise-classroom"
+  },
+  {
+    "id": "doc32",
+    "title": "Remote work and employee productivity metrics",
+    "text": "Observational studies and employer datasets show mixed productivity effects from remote work, with heterogeneity by role and employee preferences.",
+    "url": "https://example.org/remote-work"
+  },
+  {
+    "id": "doc33",
+    "title": "Cultural competence training in healthcare",
+    "text": "Controlled evaluations of cultural competence curricula show improved provider knowledge and self-reported confidence; impact on patient outcomes is mixed.",
+    "url": "https://example.org/cultural-competence"
+  },
+  {
+    "id": "doc34",
+    "title": "Nudges to increase organ donation registrations",
+    "text": "Behavioral interventions such as default opt-outs and reminders substantially increase organ donor registrations in population studies.",
+    "url": "https://example.org/organ-nudges"
+  },
+  {
+    "id": "doc35",
+    "title": "Renewable energy adoption and community economics",
+    "text": "Case studies and local econometric analyses show that community-scale renewable projects can produce jobs and modest local economic benefits.",
+    "url": "https://example.org/renewables-community"
+  },
+  {
+    "id": "doc36",
+    "title": "Genetic risk scores and disease prediction",
+    "text": "Polygenic risk scores improve risk stratification for common diseases in research cohorts, but generalizability across ancestries is limited.",
+    "url": "https://example.org/prs-disease"
+  },
+  {
+    "id": "doc37",
+    "title": "Robotics-assisted rehabilitation after stroke",
+    "text": "Randomized and quasi-randomized trials indicate robot-assisted therapies can improve motor outcomes when combined with conventional rehabilitation.",
+    "url": "https://example.org/robotics-stroke"
+  },
+  {
+    "id": "doc38",
+    "title": "Antimicrobial stewardship programs in hospitals",
+    "text": "Intervention studies show stewardship reduces inappropriate antibiotic use and can lower resistance rates when sustained over time.",
+    "url": "https://example.org/antimicrobial-stewardship"
+  },
+  {
+    "id": "doc39",
+    "title": "Early childhood nutrition programs and cognitive development",
+    "text": "Randomized nutrition supplementation in early childhood is associated with small-to-moderate improvements in cognitive outcomes in low-resource settings.",
+    "url": "https://example.org/child-nutrition"
+  },
+  {
+    "id": "doc40",
+    "title": "Graph neural networks for molecular property prediction",
+    "text": "GNN architectures provide state-of-the-art predictions for several molecular properties given appropriate training sets, but require careful validation.",
+    "url": "https://example.org/gnn-molecules"
+  },
+  {
+    "id": "doc41",
+    "title": "Hydroponic agriculture and yield optimization",
+    "text": "Controlled-environment studies highlight hydroponic systems as efficient in water use and capable of higher yields per area for leafy greens.",
+    "url": "https://example.org/hydroponics"
+  },
+  {
+    "id": "doc42",
+    "title": "Digital contact tracing and outbreak control",
+    "text": "Modeling and implementation studies suggest digital contact tracing can reduce transmission when uptake is high and combined with testing.",
+    "url": "https://example.org/contact-tracing"
+  },
+  {
+    "id": "doc43",
+    "title": "Low-intensity reading interventions and literacy",
+    "text": "School-based reading interventions delivered in short daily sessions show reliable improvements in decoding and comprehension among early learners.",
+    "url": "https://example.org/reading-interventions"
+  },
+  {
+    "id": "doc44",
+    "title": "Workplace ergonomic changes and musculoskeletal pain",
+    "text": "Ergonomic interventions including adjustable desks and education reduce self-reported musculoskeletal pain in office workers.",
+    "url": "https://example.org/ergonomics"
+  },
+  {
+    "id": "doc45",
+    "title": "Behavioral weight-loss programs in primary care",
+    "text": "Primary care–delivered behavioral programs achieve modest weight loss at 12 months; intensity predicts magnitude of effect.",
+    "url": "https://example.org/behavioral-weight-loss"
+  },
+  {
+    "id": "doc46",
+    "title": "Blockchain for supply chain transparency",
+    "text": "Case studies show blockchain can improve traceability and trust in supply chains, though implementation complexity and costs vary.",
+    "url": "https://example.org/blockchain-supply"
+  },
+  {
+    "id": "doc47",
+    "title": "Peer support groups for chronic pain management",
+    "text": "Randomized and quasi-experimental evidence suggests peer-support reduces pain catastrophizing and improves coping, with variable pain reduction.",
+    "url": "https://example.org/peer-chronic-pain"
+  },
+  {
+    "id": "doc48",
+    "title": "Early language exposure and bilingualism benefits",
+    "text": "Longitudinal studies indicate early second-language exposure supports vocabulary growth and later academic advantages in biliteracy programs.",
+    "url": "https://example.org/language-exposure"
+  },
+  {
+    "id": "doc49",
+    "title": "Electric vehicle incentives and adoption",
+    "text": "Policy evaluations show that purchase incentives and charging infrastructure correlate with higher EV uptake in multiple regions.",
+    "url": "https://example.org/ev-incentives"
+  },
+  {
+    "id": "doc50",
+    "title": "Wearable sensors for fall detection in elderly",
+    "text": "Pilot studies using accelerometers and gyroscopes demonstrate promising automated fall detection, with ongoing work to reduce false alarms.",
+    "url": "https://example.org/wearable-fall-detection"
+  },
+  {
+    "id": "doc51",
+    "title": "Financial literacy education and savings behavior",
+    "text": "Randomized interventions offering financial education combined with incentives increase short-term savings; long-term effects vary.",
+    "url": "https://example.org/financial-literacy"
+  },
+  {
+    "id": "doc52",
+    "title": "Reduced-screen classrooms and attention",
+    "text": "Interventional studies indicate lowering device use in early grades may improve classroom attention and reduce off-task behavior.",
+    "url": "https://example.org/reduced-screen-classroom"
+  },
+  {
+    "id": "doc53",
+    "title": "Surgical checklist implementation and patient safety",
+    "text": "Implementation of surgical safety checklists is associated with reductions in perioperative complications and mortality in multicenter studies.",
+    "url": "https://example.org/surgical-checklist"
+  },
+  {
+    "id": "doc54",
+    "title": "Community water fluoridation and dental health",
+    "text": "Ecological and cohort studies show community fluoridation reduces dental caries prevalence in children, with established public health benefits.",
+    "url": "https://example.org/fluoridation"
+  },
+  {
+    "id": "doc55",
+    "title": "Machine translation evaluation on low-resource languages",
+    "text": "Research highlights promise for transfer learning but points out remaining gaps in quality and fairness for low-resource language MT systems.",
+    "url": "https://example.org/mt-low-resource"
+  },
+  {
+    "id": "doc56",
+    "title": "Hydration and cognitive performance in children",
+    "text": "Acute hydration studies show small improvements in attention and short-term memory in children after fluid intake relative to mild dehydration.",
+    "url": "https://example.org/hydration-cognition"
+  },
+  {
+    "id": "doc57",
+    "title": "In-school physical activity breaks and concentration",
+    "text": "Short activity breaks during class time modestly increase on-task behavior and may improve immediate academic performance.",
+    "url": "https://example.org/activity-breaks"
+  },
+  {
+    "id": "doc58",
+    "title": "Antidepressant discontinuation and relapse risk",
+    "text": "Meta-analyses indicate relapse risk increases substantially after abrupt antidepressant discontinuation compared with continuation in at-risk patients.",
+    "url": "https://example.org/antidepressant-discontinuation"
+  },
+  {
+    "id": "doc59",
+    "title": "Time-management training for university students",
+    "text": "Controlled evaluations show time-management interventions improve perceived study efficiency and reduce procrastination scores.",
+    "url": "https://example.org/time-management"
+  },
+  {
+    "id": "doc60",
+    "title": "Open educational resources and learning outcomes",
+    "text": "Comparative studies show OER adoption does not harm learning outcomes and reduces costs for students, with generally positive acceptance.",
+    "url": "https://example.org/oer-learning"
+  },
+  {
+    "id": "doc61",
+    "title": "Ocean acidification impacts on coral growth",
+    "text": "Experimental mesocosm studies demonstrate that lower pH reduces calcification rates in sensitive coral species under controlled conditions.",
+    "url": "https://example.org/ocean-acidification"
+  },
+  {
+    "id": "doc62",
+    "title": "Dietary interventions for pediatric obesity",
+    "text": "Family-based dietary and activity interventions produce modest BMI reductions in children in randomized trials when multi-component.",
+    "url": "https://example.org/pediatric-obesity"
+  },
+  {
+    "id": "doc63",
+    "title": "Text messaging for smoking cessation",
+    "text": "Automated SMS programs increase quit rates modestly over brief counseling in several RCTs with adult smokers.",
+    "url": "https://example.org/sms-cessation"
+  },
+  {
+    "id": "doc64",
+    "title": "Energy-efficient building retrofits and occupant comfort",
+    "text": "Field studies show retrofits improve energy efficiency and, when done well, maintain or improve occupant thermal comfort.",
+    "url": "https://example.org/building-retrofits"
+  },
+  {
+    "id": "doc65",
+    "title": "Microcredit programs and female empowerment",
+    "text": "Mixed-method evaluations show microcredit increases business formation and sometimes women's decision-making power; poverty impacts are heterogeneous.",
+    "url": "https://example.org/microcredit"
+  },
+  {
+    "id": "doc66",
+    "title": "Antihypertensive adherence with fixed-dose combinations",
+    "text": "Clinical trials indicate fixed-dose combination pills improve medication adherence and blood pressure control relative to multiple separate pills.",
+    "url": "https://example.org/fdc-hypertension"
+  },
+  {
+    "id": "doc67",
+    "title": "Early childhood screen exposure and language development",
+    "text": "Observational studies link excessive early screen time with delays in expressive language; caregiver interaction mitigates some risk.",
+    "url": "https://example.org/screen-language"
+  },
+  {
+    "id": "doc68",
+    "title": "Precision agriculture and yield forecasting",
+    "text": "Remote sensing combined with machine learning improves yield predictions and can guide input application in field trials.",
+    "url": "https://example.org/precision-ag"
+  },
+  {
+    "id": "doc69",
+    "title": "Hydrogen fuel cells for backup power",
+    "text": "Pilot deployments show feasibility of hydrogen fuel cells for resilient backup power with considerations for cost and infrastructure.",
+    "url": "https://example.org/hydrogen-backup"
+  },
+  {
+    "id": "doc70",
+    "title": "Cognitive load theory applied to multimedia learning",
+    "text": "Experimental studies support split-attention and modality principles for reducing extraneous cognitive load in multimedia instructional design.",
+    "url": "https://example.org/cognitive-load"
+  },
+  {
+    "id": "doc71",
+    "title": "Peer-led sexual health education and condom use",
+    "text": "Cluster-RCTs of peer-led programs in schools showed increases in condom use intentions and occasional improvements in reported use.",
+    "url": "https://example.org/peer-sexual-health"
+  },
+  {
+    "id": "doc72",
+    "title": "Wastewater surveillance for infectious disease detection",
+    "text": "Population-level wastewater monitoring provides early signals of community infection trends and complements clinical surveillance systems.",
+    "url": "https://example.org/wastewater-surveillance"
+  },
+  {
+    "id": "doc73",
+    "title": "Solar irrigation systems and smallholder yields",
+    "text": "Program evaluations link solar-powered irrigation adoption to more reliable water access and yield increases in water-limited regions.",
+    "url": "https://example.org/solar-irrigation"
+  },
+  {
+    "id": "doc74",
+    "title": "High school career counseling and postsecondary enrollment",
+    "text": "Controlled studies show enhanced counseling services modestly raise college application rates and enrollment among first-generation students.",
+    "url": "https://example.org/career-counseling"
+  },
+  {
+    "id": "doc75",
+    "title": "Sustainable fisheries management and stock recovery",
+    "text": "Policy analyses and time-series data confirm that catch limits and community co-management can aid fish stock recovery.",
+    "url": "https://example.org/fisheries-management"
+  },
+  {
+    "id": "doc76",
+    "title": "Cognitive behavioral interventions for exam anxiety",
+    "text": "Brief CBT modules reduce exam-related anxiety and improve self-efficacy in university student pilots and small trials.",
+    "url": "https://example.org/cbt-exam-anxiety"
+  },
+  {
+    "id": "doc77",
+    "title": "Image segmentation networks for biomedical images",
+    "text": "U-Net and derivative architectures consistently perform well on biomedical segmentation tasks when training data is sufficient and augmented.",
+    "url": "https://example.org/unet-bio"
+  },
+  {
+    "id": "doc78",
+    "title": "Community-based handwashing campaigns and diarrhea",
+    "text": "Cluster-RCTs indicate combined hygiene promotion and soap distribution reduces incidence of diarrheal disease in children under five.",
+    "url": "https://example.org/handwashing"
+  },
+  {
+    "id": "doc79",
+    "title": "Microplastics in urban waterways and ecological effects",
+    "text": "Environmental monitoring reveals microplastic contamination in urban rivers; ecological impact studies are emerging but still limited.",
+    "url": "https://example.org/microplastics"
+  },
+  {
+    "id": "doc80",
+    "title": "Gamification in online courses and learner engagement",
+    "text": "Quasi-experimental evidence shows gamified elements improve short-term engagement metrics; long-term learning impacts are mixed.",
+    "url": "https://example.org/gamification"
+  },
+  {
+    "id": "doc81",
+    "title": "Antibody waning after vaccination",
+    "text": "Serologic studies show antibody titers decline over months post-vaccination; booster doses restore antibody levels and protection.",
+    "url": "https://example.org/antibody-waning"
+  },
+  {
+    "id": "doc82",
+    "title": "Urban heat island mitigation via cool roofs",
+    "text": "Field trials show cool roofing materials reduce building cooling loads and locally reduce temperatures on hot days.",
+    "url": "https://example.org/cool-roofs"
+  },
+  {
+    "id": "doc83",
+    "title": "Parent involvement programs and child literacy",
+    "text": "Programs engaging parents in reading activities at home are associated with improved early literacy outcomes in randomized trials.",
+    "url": "https://example.org/parent-involvement"
+  },
+  {
+    "id": "doc84",
+    "title": "Scent-based cues and memory recall",
+    "text": "Laboratory experiments suggest olfactory cues can cue episodic memory recall but show high individual variability.",
+    "url": "https://example.org/scent-memory"
+  },
+  {
+    "id": "doc85",
+    "title": "Antiretroviral therapy scale-up and HIV incidence",
+    "text": "Population-level ART scale-up is associated with reduced HIV incidence when coverage and adherence are high in program evaluations.",
+    "url": "https://example.org/art-scaleup"
+  },
+  {
+    "id": "doc86",
+    "title": "Automated essay scoring validity",
+    "text": "Comparisons of automated scoring systems with human raters show high correlations for surface-level features but caution for creativity assessment.",
+    "url": "https://example.org/automated-scoring"
+  },
+  {
+    "id": "doc87",
+    "title": "Antimicrobial coatings on medical devices",
+    "text": "Laboratory and small clinical studies show antimicrobial surface coatings reduce microbial colonization; large trials needed for clinical outcomes.",
+    "url": "https://example.org/antimicrobial-coatings"
+  },
+  {
+    "id": "doc88",
+    "title": "Workplace mindfulness and focus",
+    "text": "Employer trials of short workplace mindfulness sessions showed improved self-reported focus and reduced stress during pilot periods.",
+    "url": "https://example.org/work-mindfulness"
+  },
+  {
+    "id": "doc89",
+    "title": "Precision dosing for oncology therapies",
+    "text": "Pharmacogenomic-informed dosing strategies improve tolerability and may improve outcomes in selected oncology settings.",
+    "url": "https://example.org/precision-dosing"
+  },
+  {
+    "id": "doc90",
+    "title": "Digital storytelling to improve civic engagement",
+    "text": "Community projects using digital storytelling report increased civic dialogue and local participation in small-scale evaluations.",
+    "url": "https://example.org/digital-storytelling"
+  },
+  {
+    "id": "doc91",
+    "title": "Hydration strategies for endurance athletes",
+    "text": "Randomized and crossover studies provide guidance on sodium-containing fluids to prevent hyponatremia and optimize performance.",
+    "url": "https://example.org/hydration-athletes"
+  },
+  {
+    "id": "doc92",
+    "title": "Community policing and crime reduction",
+    "text": "Field evaluations of community policing initiatives show mixed results with local context driving effectiveness.",
+    "url": "https://example.org/community-policing"
+  },
+  {
+    "id": "doc93",
+    "title": "Behavioral economics and tax compliance nudges",
+    "text": "Field RCTs demonstrate that normative messages and simplified forms increase tax compliance rates slightly but robustly.",
+    "url": "https://example.org/tax-nudges"
+  },
+  {
+    "id": "doc94",
+    "title": "Home visiting programs for newborn health",
+    "text": "Home visiting trials show improvements in breastfeeding rates and parent knowledge; mixed evidence for long-term child development benefits.",
+    "url": "https://example.org/home-visiting"
+  },
+  {
+    "id": "doc95",
+    "title": "Antioxidant supplements and aging biomarkers",
+    "text": "Clinical trials of common antioxidants show inconsistent effects on surrogate aging biomarkers and need larger, longer studies.",
+    "url": "https://example.org/antioxidants-aging"
+  },
+  {
+    "id": "doc96",
+    "title": "Food labeling and consumer choices",
+    "text": "Randomized supermarket experiments and observational studies show front-of-pack labels can shift purchases toward healthier options modestly.",
+    "url": "https://example.org/food-labeling"
+  },
+  {
+    "id": "doc97",
+    "title": "Multimodal transport integration and commute times",
+    "text": "Transport planning evaluations show multimodal integration reduces travel times and increases public transit adoption when coordinated.",
+    "url": "https://example.org/multimodal-transport"
+  },
+  {
+    "id": "doc98",
+    "title": "Civic tech platforms and government transparency",
+    "text": "Pilot studies show civic tech platforms increase access to public information and citizen reporting, with sustained use depending on government responsiveness.",
+    "url": "https://example.org/civic-tech"
+  },
+  {
+    "id": "doc99",
+    "title": "Digital divide interventions for telehealth uptake",
+    "text": "Programs that supply devices and training to older adults improve telehealth engagement and satisfaction in small trials.",
+    "url": "https://example.org/digital-divide"
+  },
+  {
+    "id": "doc100",
+    "title": "Short-term financial incentives for vaccination uptake",
+    "text": "Field trials show conditional cash transfers and vouchers increase short-term uptake of vaccinations in certain contexts.",
+    "url": "https://example.org/vaccine-incentives"
+  }
+]
