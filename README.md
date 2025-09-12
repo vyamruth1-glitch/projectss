@@ -32,5 +32,5 @@ It combines **retrieval of scientific evidence** (via arXiv API or FAISS) with *
 
 Clone the repo:
 ```bash
-git clone https://github.com/<your-username>/hypothesis_generator.git
+git clone https://github.com/Sumukhbu/Hypothesis_Generator.git
 cd hypothesis_generator
